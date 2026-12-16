@@ -61,7 +61,7 @@ Deep fine-tuning lives in `fine-tuning-engineer-learning`. Same shape — the re
 - **Anthropic — orchestration and agent patterns.** <https://www.anthropic.com/research/building-effective-agents>
 - **Ma, Achiam, Bansal, Bavarian, Belgum, Bello, Berdine, Bernadett-Shapiro, Berner, Bogdonoff, Boiko, Boyd, Brakman, Brockman, Brooks, Brundage, Button, Cai, Campbell, ..., et al., *GPT-4 Technical Report*** (2023) — architectural context for hybrid systems' expensive-model tier. <https://arxiv.org/abs/2303.08774>
 - **Ong, Almahairi, Wu, Chiang, Wu, Gonzalez, Kadous, Stoica, *RouteLLM: Learning to Route LLMs with Preference Data*** (2024) — a modern reference for LLM routing between tiers. <https://arxiv.org/abs/2406.18665>
-- **Bang, Ma, Ohkuma, *A Systematic Study on Retrieval + Reranking for LLMs*** (see: <https://arxiv.org/abs/2504.07717>) — retrieval + rerank composition patterns. <!-- needs-research: verify the primary citation for LLM-as-reranker in production; the composition pattern is well-known but a single canonical paper is not obvious. -->
+- **Sun, Yan, Ma, Wang, Ren, Chen, Yin, Ren, *Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents*** (EMNLP 2023, Outstanding Paper Award) — the canonical reference for LLM-as-reranker, introducing RankGPT. <https://arxiv.org/abs/2304.09542>
 - **Zilliz — GPTCache** (open-source semantic caching for LLM applications). <https://github.com/zilliztech/GPTCache>
 
 ## Cost, latency, and reliability (chapter 04, exercise 04)
@@ -107,8 +107,6 @@ The escalation chapter refers to peer tracks in the wider AICG curriculum ecosys
 - Peer platform tracks: `ai-infra-ml-platform-learning`, `ai-infra-mlops-learning`.
 - Governance / security counterparts: `ai-governance-analyst-learning`, `ai-infra-security-learning`.
 - Higher-level tracks: `staff-ml-engineer-learning`, `principal-ml-engineer-learning`.
-
-<!-- needs-research: verify the public URLs for each peer-track repo once the ai-infra-curriculum org page is finalised. The track slugs above are stable but the exact URL prefix is org-dependent. -->
 
 ## Canonical texts (all chapters)
 
