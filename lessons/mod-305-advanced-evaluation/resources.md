@@ -10,7 +10,7 @@ Curated external references. These are the primary and authoritative sources cit
 ## Statistical inference for offline eval (chapter 01, exercise 01)
 
 - **Bradley Efron, Robert J. Tibshirani, *An Introduction to the Bootstrap*** (Chapman & Hall, 1993). The canonical reference on bootstrap methods used by chapter 01's paired CI framing. <https://www.routledge.com/An-Introduction-to-the-Bootstrap/Efron-Tibshirani/p/book/9780412042317>
-- **Quinn McNemar, *Note on the sampling error of the difference between correlated proportions or percentages*** (Psychometrika, 1947) — the origin of the paired discrete-outcome test chapter 01 cites. <!-- needs-research: verify a stable public URL for the McNemar 1947 paper; the standard psychometric-journal URL is behind a paywall. -->
+- **Quinn McNemar, *Note on the sampling error of the difference between correlated proportions or percentages*** (Psychometrika 12(2):153–157, 1947; DOI [10.1007/BF02295996](https://doi.org/10.1007/BF02295996)) — the origin of the paired discrete-outcome test chapter 01 cites. The full text sits behind the Psychometrika paywall; the citation above is the stable scholarly reference.
 - **Jesse Frederik and Maurits Martijn, and countless others, on the *garden of forking paths* / metrics shopping.** Chapter 01's "primary metric is chosen before the candidate exists" rule has a broader statistical-discipline background; Andrew Gelman's [*The garden of forking paths*](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) is a widely-cited exposition.
 
 ## Slice and adversarial evaluation (chapter 02, exercise 01)
@@ -86,13 +86,11 @@ Where the harness scores an LLM-augmented feature, vendor pricing and rate limit
 
 The chapter-05 hand-off notes and the exercise-04 stretch goals point at the AICG peer tracks below. Consult the READMEs of each for the delegation-contract vocabulary.
 
-- `model-evaluation-engineer-learning` — evaluation-engineering depth: benchmark curation, held-out design, dataset governance.
-- `ai-eval-engineer-learning` — LLM-eval systems depth: industrial judge harnesses, judge design at scale, judge calibration methodology.
-- `rag-engineer-learning` — RAG evaluation depth for the reference-based judge case.
-- `fine-tuning-engineer-learning` — depth for the case where the judge itself is a fine-tuned evaluator model (Prometheus-style).
-- `ai-infra-mlops-learning` / `ai-infra-ml-platform-learning` — the platform stack the harness runs on and the promotion path executes through.
-
-<!-- needs-research: verify the public URLs for each peer-track repo once the ai-infra-curriculum org page is finalised. The track slugs above are stable but the exact URL prefix is org-dependent. -->
+- [`model-evaluation-engineer-learning`](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-learning) — evaluation-engineering depth: benchmark curation, held-out design, dataset governance.
+- [`ai-eval-engineer-learning`](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning) — LLM-eval systems depth: industrial judge harnesses, judge design at scale, judge calibration methodology.
+- [`rag-engineer-learning`](https://github.com/ai-engineering-curriculum/rag-engineer-learning) — RAG evaluation depth for the reference-based judge case.
+- [`fine-tuning-engineer-learning`](https://github.com/ml-engineering-curriculum/fine-tuning-engineer-learning) — depth for the case where the judge itself is a fine-tuned evaluator model (Prometheus-style).
+- [`ai-infra-mlops-learning`](https://github.com/ai-infra-curriculum/ai-infra-mlops-learning) / [`ai-infra-ml-platform-learning`](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning) — the platform stack the harness runs on and the promotion path executes through.
 
 ## Cross-references inside this module
 
