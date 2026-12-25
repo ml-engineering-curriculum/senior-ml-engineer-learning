@@ -43,8 +43,6 @@ Curated external references. These are the primary and authoritative sources the
 - **Hopsworks Feature Store documentation**. Alternative open-source feature store with version-pinning primitives the retraining chapter's rollback discipline relies on. <https://www.hopsworks.ai/>
 - **Databricks Feature Store documentation**. The Databricks-native feature-store; feature-view versioning and lineage. <https://docs.databricks.com/en/machine-learning/feature-store/index.html>
 
-<!-- needs-research: chapter 02 §3 cites "Reifman, Feldman, Cohen — Distribution shifts in machine learning: A survey" at arxiv 2005.12852. Author list and title should be confirmed against the arxiv record before this reference is added to the resource list. -->
-
 ## Cost budgets and enforcement (chapter 03, exercise 02)
 
 ### Framework and industry references
@@ -131,5 +129,3 @@ Where the SRE platform itself, the ML-platform tooling, or the depth of a specif
 - `ai-infra-mlops-learning` — the MLOps / feature-store / model-registry platform this module's SLIs and rollback machinery run on.
 - `ai-infra-ml-platform-learning` — the ML-platform layer that owns the model registry, retraining pipeline orchestrator, and the flag store the one-action rollback property depends on.
 - `data-engineering-learning` — depth on the upstream data pipelines whose lateness the freshness SLI catches.
-
-<!-- needs-research: verify the public URLs for each peer-track repo once the ai-infra-curriculum org page is finalised. The track slugs above are stable but the exact URL prefix is org-dependent. -->
